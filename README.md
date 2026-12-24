@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**Dhivakar47/Dhivakar47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Dhivakar 👋
 
-Here are some ideas to get you started:
+### Aspiring Software Engineer | Python Developer | Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a passionate fresher interested in building practical software
+applications and solving real-world problems through technology.
+
+- 🔭 Currently working on: Pharmacy Management System
+- 🌱 Learning: Python, FastAPI, React.js, SQL and REST APIs
+- 💻 Interested in: Software Development, Backend Development and Full Stack Development
+- 🚀 Projects: Placement Management System, Pharmacy Management System
+- 📫 GitHub: https://github.com/Dhivakar47
+
+### 🛠️ Technical Skills
+
+**Programming:** Python, SQL
+
+**Frontend:** HTML, CSS, React.js
+
+**Backend:** FastAPI, Flask, REST APIs
+
+**Database:** MySQL
+
+**Tools:** Git, GitHub, VS Code
+
+### 📌 Featured Projects
+
+- CampusConnect – Placement Management System
+- Pharmacy Management System
+- MALTRAINS – Train Maintenance Project
+
+### 🎯 Career Objective
+
+Looking for an opportunity to start my career in the IT industry,
+contribute to software development projects and continuously
+improve my technical skills.
