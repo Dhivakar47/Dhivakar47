@@ -1,37 +1,49 @@
-
 # Hi, I'm Dhivakar 👋
 
-### Aspiring Software Engineer | Python Developer | Full Stack Developer
+### Aspiring Software Engineer | Python Developer
 
-I'm a passionate fresher interested in building practical software
-applications and solving real-world problems through technology.
+I’m a fresher building practical applications and strengthening my skills in backend and full-stack development. I enjoy learning by building projects, working with databases, and understanding how frontend and backend systems communicate.
 
-- 🔭 Currently working on: Pharmacy Management System
-- 🌱 Learning: Python, FastAPI, React.js, SQL and REST APIs
-- 💻 Interested in: Software Development, Backend Development and Full Stack Development
-- 🚀 Projects: Placement Management System, Pharmacy Management System
-- 📫 GitHub: https://github.com/Dhivakar47
+- 🔭 **Currently building:** Pharmacy Management System
+- 🌱 **Learning and practising:** Python, FastAPI, Flask, React.js, SQL, REST APIs
+- 💡 **Interested in:** Backend development, full-stack development, and software engineering
+- 📍 **Open to:** Entry-level IT and software development opportunities
+- 🌐 **GitHub:** [Dhivakar47](https://github.com/Dhivakar47)
 
-### 🛠️ Technical Skills
+---
 
-**Programming:** Python, SQL
+## 🛠️ Tech Stack
 
-**Frontend:** HTML, CSS, React.js
-
-**Backend:** FastAPI, Flask, REST APIs
-
-**Database:** MySQL
-
+**Programming:** Python, JavaScript, SQL  
+**Frontend:** HTML, CSS, React.js  
+**Backend:** FastAPI, Flask, REST APIs  
+**Database:** MySQL  
 **Tools:** Git, GitHub, VS Code
 
-### 📌 Featured Projects
+---
 
-- CampusConnect – Placement Management System
-- Pharmacy Management System
-- MALTRAINS – Train Maintenance Project
+## 🚀 Featured Projects
 
-### 🎯 Career Objective
+### [CampusConnect – Placement Management System](https://github.com/Dhivakar47/campusconnect-placement-system)
+A full-stack placement management application built with Python, FastAPI, React.js, and MySQL. It supports student and coordinator workflows, placement drives, applications, and eligibility checks.
 
-Looking for an opportunity to start my career in the IT industry,
-contribute to software development projects and continuously
-improve my technical skills.
+### [Pharmacy Management System](https://github.com/Dhivakar47/PharmacyManagementSystem)
+A project in development using Python, React.js, and MySQL, planned to manage medicines, suppliers, customers, sales, purchases, and inventory.
+
+### [MALTRAINS](https://github.com/Dhivakar47/MALTRAINS)
+A project repository exploring railway/train maintenance. See the repository for implementation details.
+
+---
+
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dhivakar47&show_icons=true&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhivakar47&layout=compact&hide_border=true)
+
+---
+
+## 📫 Connect
+
+- GitHub: [github.com/Dhivakar47](https://github.com/Dhivakar47)
+
+*I’m continuously learning, building, and improving through hands-on practice.*
