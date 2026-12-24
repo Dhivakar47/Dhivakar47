@@ -53,8 +53,8 @@ I'm a fresher interested in software engineering, backend development, full-stac
 ### [CampusConnect – Placement Management System](https://github.com/Dhivakar47/campusconnect-placement-system)
 A full-stack placement management application built with **Python, FastAPI, React.js and MySQL**. The project covers student and coordinator workflows, placement drives, applications and eligibility checks.
 
-### [Pharmacy Management System](https://github.com/Dhivakar47/PharmacyManagementSystem)
-A project in development using **Python, React.js and MySQL**, with a focus on medicine, supplier, customer, sales, purchase and inventory management.
+### [PharmacyFlow – Pharmacy Management System](https://github.com/Dhivakar47/PharmacyManagementSystem/tree/dhivakar47-pharmacy-management-system)
+Currently in development using **Python, FastAPI, SQLAlchemy, PostgreSQL, React and TypeScript**. The application focuses on medicine, supplier, customer, sales, purchase and inventory workflows. Source code is currently on the project branch while the README/branch merge is being finalized.
 
 ### [MALTRAINS](https://github.com/Dhivakar47/MALTRAINS)
 A React and TypeScript application. Visit the repository README for its current scope, setup instructions and implementation details.
