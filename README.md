@@ -1,35 +1,52 @@
 <!-- Profile README for https://github.com/Dhivakar47 -->
 
 <h1 align="center">Hi, I'm Dhivakar 👋</h1>
-<h3 align="center">Aspiring Software Engineer | Python & Full-Stack Development</h3>
+<h3 align="center">Aspiring Software & AI Engineer | Python | Full-Stack Development | Generative AI</h3>
 
 <p align="center">
   <a href="https://github.com/Dhivakar47">
     <img src="https://img.shields.io/badge/GitHub-Dhivakar47-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-2563EB?style=for-the-badge" alt="Software development focus" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Learning%20%26%20Opportunities-16A34A?style=for-the-badge" alt="Learning and opportunities" />
+  <img src="https://img.shields.io/badge/Focus-Software%20%26%20AI%20Development-2563EB?style=for-the-badge" alt="Software and AI development" />
+  <img src="https://img.shields.io/badge/Open%20to-Software%20%26%20AI%20Roles-16A34A?style=for-the-badge" alt="Open to software and AI roles" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a fresher building practical software applications and strengthening my skills in backend and full-stack development. I enjoy learning by building projects, working with databases, and understanding how frontend and backend systems communicate.
+I'm a fresher interested in software engineering, backend development, full-stack applications, and the growing field of Generative AI. I enjoy building practical projects, working with databases, and learning how applications and AI-powered systems solve real-world problems.
 
 - 🔭 Currently building: **Pharmacy Management System**
-- 🌱 Practising: **Python, FastAPI, Flask, React.js, SQL and REST APIs**
-- 💡 Interested in: **Backend development, full-stack development and software engineering**
-- 🎯 Goal: Contribute to real-world software projects and grow as an engineer
+- 🌱 Currently learning: **Generative AI and its practical applications**
+- 💻 Development interests: **Python, backend development, full-stack applications and APIs**
+- 🤖 Exploring: **Generative AI concepts and AI-related engineering roles**
+- 🎯 Open to entry-level opportunities in **software development, Python/backend development, and AI/GenAI-related roles**
 - 📂 Explore my work: [github.com/Dhivakar47](https://github.com/Dhivakar47)
 
-## 🧰 Technologies & Tools
+## 🧰 Skills & Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,react,js,html,css,mysql,git,github,vscode&perline=6" alt="Technology icons" />
-</p>
+**Programming:** Python · JavaScript · SQL
 
-**Core skills:** Python · JavaScript · SQL · React.js · FastAPI · Flask · REST APIs · MySQL · Git
+**Frontend:** React.js · HTML · CSS
+
+**Backend & APIs:** FastAPI · Flask · REST APIs
+
+**Databases:** MySQL · PostgreSQL
+
+**Python Libraries:** NumPy · Pandas
+
+**Tools & Platforms:** Docker · Git · GitHub · VS Code
+
+**Foundations:** Computer Networks · Database Management · Object-Oriented Programming
+
+## 📚 Currently Learning
+
+- Generative AI fundamentals and practical use cases
+- How LLM-powered applications are designed
+- AI application development concepts and tools
+
+*These are active learning areas; I’m continuing to build hands-on experience.*
 
 ## 🚀 Featured Projects
 
@@ -61,4 +78,4 @@ A React and TypeScript application. Visit the repository README for its current 
 
 ---
 
-<p align="center"><i>Learn continuously. Build consistently. Improve every day.</i></p>
+<p align="center"><i>Learn continuously. Build consistently. Explore what's next.</i></p>
