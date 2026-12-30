@@ -26,7 +26,7 @@ I'm a fresher interested in software engineering, backend development, full-stac
 
 ## 🧰 Skills & Technologies
 
-**Programming:** Python · JavaScript · SQL
+**Programming:** Python · SQL
 
 **Frontend:** React.js · HTML · CSS
 
