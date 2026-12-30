@@ -23,7 +23,7 @@ I'm a fresher interested in software engineering, backend development, full-stac
 - 🤖 Exploring: **Generative AI concepts and AI-related engineering roles**
 - 🎯 Open to entry-level opportunities in **software development, Python/backend development, and AI/GenAI-related roles**
 - 📂 Explore my work: [github.com/Dhivakar47](https://github.com/Dhivakar47)
-- 🌐 Explore my portfolio: dhivakar-portfolio-lqq0.netlify.app
+- 🌐 Explore my portfolio: [View Portfolio](https://dhivakar-portfolio-lqq0.netlify.app/)
 
 ## 🧰 Skills & Technologies
 
