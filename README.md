@@ -17,7 +17,6 @@
 
 I'm a fresher interested in software engineering, backend development, full-stack applications, and the growing field of Generative AI. I enjoy building practical projects, working with databases, and learning how applications and AI-powered systems solve real-world problems.
 
-- 🔭 Currently building: **Pharmacy Management System**
 - 🌱 Currently learning: **Generative AI and its practical applications**
 - 💻 Development interests: **Python, backend development, full-stack applications and APIs**
 - 🤖 Exploring: **Generative AI concepts and AI-related engineering roles**
